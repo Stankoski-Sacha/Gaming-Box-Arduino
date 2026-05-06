@@ -1,0 +1,5 @@
+﻿Nom,Quantité,Composant
+"U1",1," Arduino Uno R3"
+"U2",1,"Basé sur PCF8574, 39 (0x27) Écran LCD 16x2 (I2C)"
+"S1, S2, S3, S4",4," Bouton-poussoir"
+"U3",1,"Basé sur PCF8574, 38 (0x26) Écran LCD 16x2 (I2C)"
