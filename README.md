@@ -6,8 +6,9 @@ A handheld mini gaming console built on an **Arduino Uno R3**, featuring **8 cas
 
 ## 📸 Circuit Preview
 
+<img width="1420" height="681" alt="Capture d’écran du 2026-05-06 12-56-05" src="https://github.com/user-attachments/assets/98272e5d-5ec3-46d9-a29b-aad9e0aae502" />
 
-
+To see a detailled model of the breadboard and circuits, go to board_design and look at the .pdf
 ---
 
 ## 🗂️ Table of Contents
